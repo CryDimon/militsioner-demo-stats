@@ -1,1 +1,1 @@
-{"updated":1796784601276,"twitch_streams":[{"name":"gingiskai","login":"gingiskai","viewers":2,"title":"Demo time!","lang":"EN"}],"errors":{"review list":"Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"}}
+{"updated":1796785201283,"twitch_streams":[{"name":"gingiskai","login":"gingiskai","viewers":2,"title":"Demo time!","lang":"EN"}],"errors":{"review list":"502 https://store.steampowered.com/appreviews/4627010?json=1&language=all&purchase_type=all&filter=recent&num_per_page=100&cursor=*"}}
