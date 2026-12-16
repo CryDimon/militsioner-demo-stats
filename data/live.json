@@ -1,1 +1,1 @@
-{"updated":1797452401415,"twitch_streams":[{"name":"bennbreaker","login":"bennbreaker","viewers":4,"title":"Heute paar Demos:D","lang":"DE"}],"errors":{"followers":"429 https://steamcommunity.com/games/1373530/memberslistxml/?xml=1","review list":"Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"}}
+{"updated":1797453002626,"twitch_streams":[],"errors":{"review list":"Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON","followers":"429 https://steamcommunity.com/games/1373530/memberslistxml/?xml=1"}}
